@@ -54,4 +54,4 @@ Download the repository and open `index.html` in a browser.
 
 ## Built with
 
-HTML canvas, JavaScript and the Web Audio API. Built with help from Claude.
+HTML canvas, JavaScript and the Web Audio API.
